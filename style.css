@@ -1,0 +1,222 @@
+body {
+    background-color: #fad7f0;
+
+}
+
+h2 {
+   background-color:darkgreen;
+    width:204px;
+    margin-left:7px;
+    margin-bottom:50px;
+    padding-top:5px;
+    padding-bottom:4px;
+    padding-left: 11px;
+    border-radius:10px;
+    border: solid black 2px;
+    color:black;
+    font-family:cursive;
+}
+
+#MonstersOnlyMonster {
+    position:absolute;
+    top:25px;
+    left:183px;
+}
+
+#starsleft {
+    position:absolute;
+    left:499px;
+    top:29px;
+}
+
+
+#starsright {
+    position:absolute;
+    left:720px;
+    top:29px;
+}
+
+
+.container {
+    background-color:white;
+    border:double black 7px;
+    border-radius: 10px;
+    width:1250px;
+    height: 1400px;
+    position:relative;
+    margin-left:auto;
+    margin-right:auto;
+    top:55px;
+
+}
+    
+#mysketch {
+    position:absolute;
+    top:311px;
+    left:47px;
+    border:solid black 6px;
+    border-radius:5px;
+}
+
+
+#name {
+    font-size: 41px;
+    font-family:cursive;
+    font-weight:bold;
+    position:absolute;
+    top:4px;
+    left:600px;
+}
+
+#contactme {
+    background-color: #78dade; 
+    width:119px;
+    font-size: 23px;
+    text-align:center;
+    border:solid 2px;
+    padding:5px; 
+    border-radius:10px;
+    position: absolute;
+    left:74px;
+    top:169px;
+}
+
+#age {
+    background-color: #78dade; 
+    width:102px;
+    font-size: 23px;
+    text-align:center;
+    border:solid 2px;
+    padding:5px; 
+    border-radius:10px;
+    position: absolute;
+    left:1054px;
+    top:169px; 
+}
+
+
+#Bio {
+    font-size:29px;
+    position: absolute;
+    top:271px;
+    left:643px;
+}
+
+
+.biodescription {
+    position:absolute;
+    background-color:#f0b2ff;
+    font-size:21px;
+    top:327px;
+    left:627px;
+    width:410px;
+    padding:18px;
+    border:solid 3px;
+    border-radius:25px;
+}
+
+#FunFact {
+    font-size:29px;
+    position: absolute;
+    top:499px;
+    left:636px;
+}
+
+#funfactdescription {
+     
+    position: absolute;
+    background-color:#ae32db;
+    font-size:21px;
+    top:555px;
+    left:627px;
+    width:410px;
+    padding:18px;
+    border:solid 3px;
+    border-radius:25px;
+}
+
+#LookingFor {
+    font-size:29px;
+    position: absolute;
+    top:786px;
+    left:30px;
+}
+
+
+#lookingfordescription {
+    position: absolute;
+    background-color:#e304ff;
+    font-size:21px;
+    top:844px;
+    left:18px;
+    width:376px;
+    padding:18px;
+    border:solid 3px;
+    border-radius:25px;
+}
+
+#Likes{
+   font-size:29px;
+    position: absolute;
+    top:965px;
+    left:30px; 
+}
+
+#likesdescription {
+    position: absolute;
+    background-color:#a800ff;
+    font-size:21px;
+    top:1024px;
+    left:18px;
+    width:379px;
+    padding:18px;
+    border:solid 3px;
+    border-radius:25px;
+}
+
+
+
+#Dislikes {
+    font-size:29px;
+    position: absolute;
+    top:1180px;
+    left:30px;
+}
+
+#dislikesdescription {
+    position: absolute;
+    background-color:#8000ff;
+    font-size:21px;
+    top:1238px;
+    left:18px;
+    width:379px;
+    padding:18px;
+    border:solid 3px;
+    border-radius:25px;
+}
+
+#image1 {
+   position:absolute;
+    top:953px;
+    left:959px;
+    border-radius:10px;
+    border:solid black 5px;
+}
+
+#image2 {
+    position:absolute;
+    top:814px;
+    left:714px;
+    border-radius:10px;
+    border:solid black 5px;
+}
+
+#image3 {
+    position:absolute;
+    top:1137px;
+    left:714px;
+    border-radius:10px;
+    border:solid black 5px;
+}
+
+
